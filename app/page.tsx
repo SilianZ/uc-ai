@@ -13,7 +13,7 @@ import {
 
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
 import { Bubble, BubbleContent } from "@/components/ui/bubble"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
 import {
   Collapsible,
   CollapsibleContent,
@@ -312,6 +312,12 @@ export default function Page() {
       <header className="flex items-center justify-between gap-2 px-6 py-3">
         <h1 className="text-sm font-semibold">NoobGPT</h1>
         <div className="flex items-center gap-2">
+          <a
+            className={buttonVariants({ variant: "ghost", size: "sm" })}
+            href="https://github.com/SilianZ/uc-ai"
+          >
+            GitHub
+          </a>
           <Button
             aria-label="切换主题"
             onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
